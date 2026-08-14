@@ -127,7 +127,7 @@ class ConfigRegression():
                     'post_video_dropout': 0.05,
                     'skip_net_reduction': 2,
                     'warm_up_epochs': 75,
-                    'gamma': 0.95,
+                    'gamma': 0.24,
                     'update_epochs': 1,
                     'early_stop': 8,
                     # res
